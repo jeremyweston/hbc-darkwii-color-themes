@@ -3,7 +3,7 @@
 Homebrew Channel themes in all eight "flavours" of the DarkWii Wii Menu theme: White, Dark Blue, Yellow, Pink, Purple, Orange, Green and Red.
 
 ## Why
-The DarkWii system menu themes come in eight colours, and USB Loader GX has built-in themes in matching colours. The Homebrew Channel was the odd one out: only a purple DarkWii theme existed for it. With this set you can pick one colour and have the Wii Menu, the Homebrew Channel and USB Loader GX all match.
+The [DarkWii system menu themes](https://wiibrew.org/wiki/Wii_Menu_Themes) come in eight colours, and [USB Loader GX](https://github.com/wiidev/usbloadergx) has built-in themes in matching colours. The [Homebrew Channel](https://wiibrew.org/wiki/Homebrew_Channel) was the odd one out: only a purple DarkWii theme existed for it. With this set you can pick one colour and have the Wii Menu, the Homebrew Channel and USB Loader GX all match.
 
 ## The themes
 Each one is its own folder, ready to copy to `apps/` on the SD card.
@@ -73,14 +73,14 @@ Homebrew Channel theme for the **DarkWii Red** Wii Menu theme.
 ![HBC DarkWii Red Homebrew Channel theme preview](previews/Red.png)
 
 ## Using the original DarkWii or DarkWii Extended?
-Those two (the grey/black look by Slazor) already have a matching Homebrew Channel theme: **DarkWii HBC Theme by SoadFelix**, listed on the [WiiBrew Homebrew Channel themes page](https://wiibrew.org/wiki/Homebrew_Channel/Themes). It is not included here; get it from WiiBrew.
+Those two (the grey/black look by Slazor) already have a matching Homebrew Channel theme: **DarkWii HBC Theme by [SoadFelix](https://wiibrew.org/wiki/User:SoadFelix)**, listed on the [WiiBrew Homebrew Channel themes page](https://wiibrew.org/wiki/Homebrew_Channel/Themes). It is not included here; get it from WiiBrew.
 
 ## Credits and where every file comes from
 - Set put together by **Jeremy Weston**.
-- **MarcusRaven**: made **HBC DarkWii Purple** (2011), included here unchanged. Every other colour is built from his files: the buttons, arrows, app-list bars, icons, `theme.xml` layout and `icon.png` are his, shifted to the new colour. Originally shared on GBAtemp and Filetrip.
+- **[MarcusRaven](https://wiibrew.org/wiki/User:MarcusRaven)**: made **HBC DarkWii Purple** (2011), included here unchanged. Every other colour is built from his files: the buttons, arrows, app-list bars, icons, `theme.xml` layout and `icon.png` are his, shifted to the new colour. Originally shared in his [Homebrew Channel skin requests thread on GBAtemp](https://gbatemp.net/threads/homebrew-channel-skin-requests.310372/) and on Filetrip (now offline). He also wrote a [guide to making Homebrew Channel themes](https://gbatemp.net/threads/how-to-make-a-homebrew-channel-theme.310780/).
 - **DVBisOK**: made the eight **DarkWii colour Wii Menu themes** (`4-X_DarkWii_<colour>_NTSC.mym`, listed on the [WiiBrew Wii Menu Themes page](https://wiibrew.org/wiki/Wii_Menu_Themes)). The background picture in each recoloured theme is taken straight from the matching menu theme and resized to fit.
 - **Slazor**: made the original DarkWii menu theme that the colour versions follow.
-- **The Homebrew Channel** and its theme format are by Team Twiizers / fail0verflow.
+- **The Homebrew Channel** and its theme format are by Team Twiizers / [fail0verflow](https://fail0verflow.com/) ([source](https://github.com/fail0verflow/hbc)).
 - What is new in this set: the recolouring, fitting the backgrounds, the preview pictures and this README.
 
 ## Licence and trademarks
