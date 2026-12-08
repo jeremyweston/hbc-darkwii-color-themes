@@ -75,13 +75,18 @@ Homebrew Channel theme for the **DarkWii Red** Wii Menu theme.
 ## Using the original DarkWii or DarkWii Extended?
 Those two (the grey/black look by Slazor) already have a matching Homebrew Channel theme: **DarkWii HBC Theme by SoadFelix**, listed on the [WiiBrew Homebrew Channel themes page](https://wiibrew.org/wiki/Homebrew_Channel/Themes). It is not included here; get it from WiiBrew.
 
-## Credits
+## Credits and where every file comes from
 - Set put together by **Jeremy Weston**.
-- **HBC DarkWii Purple** is the original Homebrew Channel theme by **MarcusRaven** (2011), included unchanged. Its buttons, arrows, icons and layout are the base for every other colour here.
-- The backgrounds come from the **DarkWii Wii Menu themes by DVBisOK** (the `4-X_DarkWii_<colour>_NTSC.mym` set listed on WiiBrew).
-- The other seven are recolours: each uses the background artwork from the matching DarkWii menu theme, with MarcusRaven's buttons shifted to that colour.
+- **MarcusRaven**: made **HBC DarkWii Purple** (2011), included here unchanged. Every other colour is built from his files: the buttons, arrows, app-list bars, icons, `theme.xml` layout and `icon.png` are his, shifted to the new colour. Originally shared on GBAtemp and Filetrip.
+- **DVBisOK**: made the eight **DarkWii colour Wii Menu themes** (`4-X_DarkWii_<colour>_NTSC.mym`, listed on the [WiiBrew Wii Menu Themes page](https://wiibrew.org/wiki/Wii_Menu_Themes)). The background picture in each recoloured theme is taken straight from the matching menu theme and resized to fit.
+- **Slazor**: made the original DarkWii menu theme that the colour versions follow.
+- **The Homebrew Channel** and its theme format are by Team Twiizers / fail0verflow.
+- What is new in this set: the recolouring, fitting the backgrounds, the preview pictures and this README.
 
-Neither original author published a licence. These are shared as fan recolours with credit. If you are one of the authors and want something changed or removed, please open an issue.
+## Licence and trademarks
+- **Wii and the Wii logo are trademarks and property of Nintendo.** The Wii logo appears in the background artwork because it is part of the original DarkWii themes. This project is a fan work and is not made, endorsed or approved by Nintendo.
+- No licence could be found for MarcusRaven's or DVBisOK's themes (their files and the pages listing them carry none), so no licence is claimed or granted here for their artwork. It is shared as a fan recolour with full credit.
+- If you are one of the authors and want something changed, credited differently or removed, please open an issue and it will be done.
 
 ## Install
 1. Copy the folder for your colour (for example `HBC DarkWii Green`) into `apps/` on your SD card.
