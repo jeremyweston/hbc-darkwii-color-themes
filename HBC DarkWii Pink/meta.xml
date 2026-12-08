@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1.0">
+	<name>HBC DarkWii Pink</name>
+	<version>1.0</version>
+	<release_date>20261207000000</release_date>
+	<coder>Jeremy Weston (base theme: MarcusRaven, artwork: DVBisOK)</coder>
+	<short_description>Matches the DarkWii Pink menu theme</short_description>
+	<long_description>A Homebrew Channel theme to match the DarkWii Pink Wii Menu theme. Pair it with the same colour in USB Loader GX's built-in themes so the Wii Menu, the Homebrew Channel and the loader all match. Based on HBC DarkWii Purple by MarcusRaven, with background artwork from the DarkWii menu themes by DVBisOK.&#10;&#10;Run this like an application to apply the theme to the Homebrew Channel. Revert to the default theme by deleting the Homebrew Channel "savegame" using the data management in the Wii System Menu.</long_description>
+</app>
